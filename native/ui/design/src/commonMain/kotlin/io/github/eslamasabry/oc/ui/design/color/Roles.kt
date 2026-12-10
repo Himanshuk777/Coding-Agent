@@ -59,11 +59,45 @@ public data class Roles(
 
 /** Graphite, the default pack (stored as `opencode`), using the approved editorial role mapping. */
 public object Graphite {
-    /** Editorial dark roles, from [FlutterKitRoles]. */
-    public val dark: Roles get() = FlutterKitRoles.graphiteDark
+    /** Editorial dark roles, from [FlutterKitRoles], re-toned for RezZ-C. */
+    public val dark: Roles get() = FlutterKitRoles.graphiteDark.rezzcDark()
 
-    /** Editorial light roles, from [FlutterKitRoles]. */
-    public val light: Roles get() = FlutterKitRoles.graphiteLight
+    /** Editorial light roles, from [FlutterKitRoles], re-toned for RezZ-C. */
+    public val light: Roles get() = FlutterKitRoles.graphiteLight.rezzcLight()
 
     public fun of(dark: Boolean): Roles = if (dark) this.dark else light
 }
+
+/**
+ * RezZ-C's own default palette: a cool near-black canvas with the violet accent from the app mark.
+ * The editorial primitives stay untouched, so every other pack is unchanged; only the default
+ * (Graphite, stored as `opencode`) is re-toned.
+ */
+private fun Roles.rezzcDark(): Roles =
+    copy(
+        ground = argb(0xFF0B0B12),
+        surface1 = argb(0xFF12121A),
+        surface2 = argb(0xFF181823),
+        surface3 = argb(0xFF22222F),
+        text1 = argb(0xFFF4F2FA),
+        accent = argb(0xFFA78BFA),
+        onAccent = argb(0xFF0B0B12),
+        partner = argb(0xFF7DD3FC),
+        onPartner = argb(0xFF0B0B12),
+        codeKeyword = argb(0xFFA78BFA),
+        codeType = argb(0xFF7DD3FC),
+    )
+
+private fun Roles.rezzcLight(): Roles =
+    copy(
+        ground = argb(0xFFF7F5FF),
+        surface1 = argb(0xFFFFFFFF),
+        surface2 = argb(0xFFFDFCFF),
+        surface3 = argb(0xFFEDEAF7),
+        accent = argb(0xFF6D28D9),
+        onAccent = argb(0xFFFFFFFF),
+        partner = argb(0xFF0E7490),
+        onPartner = argb(0xFFFFFFFF),
+        codeKeyword = argb(0xFF6D28D9),
+        codeType = argb(0xFF0E7490),
+    )

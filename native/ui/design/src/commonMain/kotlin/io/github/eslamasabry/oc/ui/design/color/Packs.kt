@@ -126,7 +126,7 @@ public object Packs {
     public val static: List<PackId> = PackId.entries.filter { it != PackId.Dynamic }
 
     public val graphite: Pack by lazy {
-        Pack(PackId.Opencode, "Graphite", PackPalette.fromRoles(Graphite.dark), PackPalette.fromRoles(Graphite.light))
+        Pack(PackId.Opencode, "RezZ-C", PackPalette.fromRoles(Graphite.dark), PackPalette.fromRoles(Graphite.light))
     }
 
     private val built: Map<PackId, Pack> by lazy {
