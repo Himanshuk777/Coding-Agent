@@ -83,7 +83,7 @@
     <string name="agentsSectionTitle">エージェント</string>
     <string name="chatRequestAnswerAllowed">許可しました</string>
     <string name="servicesTitle">開発サービス</string>
-    <string name="appTitle">OpenCode Mobile</string>
+    <string name="appTitle">RezZ-C</string>
     <string name="libraryMcpTitle">MCP</string>
     <string name="workTitle">タスク</string>
     <string name="workRefresh">再読み込み</string>

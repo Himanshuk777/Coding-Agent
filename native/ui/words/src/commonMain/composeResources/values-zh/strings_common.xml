@@ -3,7 +3,7 @@
      The ARB files are frozen with Flutter: edit this file, not the ARB. -->
 <resources>
     <string name="servicesTitle">开发服务</string>
-    <string name="appTitle">OpenCode Mobile</string>
+    <string name="appTitle">RezZ-C</string>
     <string name="libraryMcpTitle">MCP</string>
     <string name="libraryTerminalTitle">终端</string>
     <string name="librarySettingsTitle">设置</string>

@@ -445,7 +445,7 @@
     <string name="openCode2UpgradeFailed">La actualización no pudo terminar de forma segura. Tus conversaciones y archivos de OpenCode 1 siguen en este teléfono, intactos. Inténtalo de nuevo cuando el servidor esté inactivo y haya suficiente espacio libre.</string>
     <string name="scheduleTitle">Mensajes programados</string>
     <string name="servicesTitle">Servicios de desarrollo</string>
-    <string name="appTitle">OpenCode Mobile</string>
+    <string name="appTitle">RezZ-C</string>
     <string name="libraryMcpTitle">MCP</string>
     <string name="workTitle">Tareas</string>
     <string name="workCancel">Cancelar</string>

@@ -2,7 +2,7 @@
 <!-- Translated with native/tools/strings/translate; English is the source. -->
 <resources>
     <string name="servicesTitle">Servizi di sviluppo</string>
-    <string name="appTitle">OpenCode Mobile</string>
+    <string name="appTitle">RezZ-C</string>
     <string name="libraryMcpTitle">MCP</string>
     <string name="libraryTerminalTitle">Terminale</string>
     <string name="librarySettingsTitle">Impostazioni</string>
