@@ -66,7 +66,7 @@
     <string name="handoffUiUnavailableWorkspace">This conversation runs inside a cloud environment. Its folder belongs to the environment’s host, so a plain terminal command cannot open it. Export and import the conversation instead.</string>
     <string name="handoffUiUnavailableReference">This conversation’s reference cannot be placed in a command safely.</string>
     <string name="handoffUiPhoneTitle">Continue on another phone</string>
-    <string name="handoffUiPhoneIntro">Scan with OpenCode Mobile on the other phone. The code holds only the server and conversation IDs.</string>
+    <string name="handoffUiPhoneIntro">Scan with RezZ-C on the other phone. The code holds only the server and conversation IDs.</string>
     <string name="handoffUiPhoneQrLabel">QR code that opens this conversation on another phone</string>
     <string name="handoffUiPhoneLinkLabel">Link</string>
     <string name="handoffUiPhoneCopyLink">Copy link</string>
@@ -147,7 +147,7 @@
     <string name="lastKnownUpdatedAgo">Updated %1$s</string>
     <string name="sessionAddressInclude">Include this server’s address</string>
     <string name="sessionAddressDisclosure">The link then shows this address and the conversation ID, never a password: the other phone still needs its own access. Screenshots, messages and the clipboard can keep it.</string>
-    <string name="sessionAddressIntro">Scan with OpenCode Mobile on the other phone. The code holds this server’s address and the conversation ID.</string>
+    <string name="sessionAddressIntro">Scan with RezZ-C on the other phone. The code holds this server’s address and the conversation ID.</string>
     <string name="sessionAddressUnsupportedHost">Only a private HTTPS address ending in .ts.net can go in a link.</string>
     <string name="sessionAddressOpenTitle">Open a shared conversation</string>
     <string name="sessionAddressConsentSaved">Open on this saved server?</string>

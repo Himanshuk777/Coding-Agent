@@ -2,10 +2,10 @@
 <!-- Converted once from lib/l10n/app_en.arb and android/app/src/main/res/values by native/tools/strings (plan 06 §13.3).
      The ARB files are frozen with Flutter: edit this file, not the ARB. -->
 <resources>
-    <string name="appExitForceStopped">OpenCode Mobile was closed %1$s</string>
-    <string name="appExitLowMemory">Android closed OpenCode Mobile %1$s to free memory</string>
-    <string name="appExitCrashed">OpenCode Mobile stopped unexpectedly %1$s</string>
-    <string name="appExitKilled">Android stopped OpenCode Mobile %1$s</string>
+    <string name="appExitForceStopped">RezZ-C was closed %1$s</string>
+    <string name="appExitLowMemory">Android closed RezZ-C %1$s to free memory</string>
+    <string name="appExitCrashed">RezZ-C stopped unexpectedly %1$s</string>
+    <string name="appExitKilled">Android stopped RezZ-C %1$s</string>
     <string name="appExitServerStopped">%1$s. Your phone\u0027s OpenCode stopped with it; it\u0027s starting again.</string>
     <string name="appExitServerAndTeamStopped">%1$s. Your phone\u0027s OpenCode and the AI Team stopped with it; they\u0027re starting again.</string>
     <string name="appExitServerStoppedManual">%1$s. Your phone\u0027s OpenCode stopped with it. Start it again when you\u0027re ready.</string>

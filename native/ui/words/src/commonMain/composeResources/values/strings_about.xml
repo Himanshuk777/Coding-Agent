@@ -2,7 +2,7 @@
 <!-- Converted once from lib/l10n/app_en.arb by native/tools/strings (plan 06 §13.3).
      The ARB files are frozen with Flutter: edit this file, not the ARB. -->
 <resources>
-    <string name="aboutBuildVersion">OpenCode Mobile %1$s+%2$s</string>
+    <string name="aboutBuildVersion">RezZ-C %1$s+%2$s</string>
     <string name="aboutSigningCertificate">Signing certificate SHA-256</string>
     <string name="connectionHelpGuideTip">Keep the server off the public internet. Reach it over Tailscale's private HTTPS, or an encrypted tunnel ending on the device running this app. Localhost on your computer is not localhost on your phone.</string>
     <string name="iosRemoteSummary">A remote client for the OpenCode server you choose. On-device server hosting and background monitoring are not available in this iOS build.</string>
@@ -31,7 +31,7 @@
     <string name="e7SettingsDetailUi22">A mobile client for an OpenCode server. Voice recognition runs locally after optional model downloads.</string>
     <string name="e7SettingsDetailUi23">A desktop client for an OpenCode server.</string>
     <string name="e7SettingsAlphaBody">Android is the supported platform; desktop builds are experimental.</string>
-    <string name="e7SettingsNonAffiliation">OpenCode Mobile is an independent community project. It is not built, maintained, endorsed by, or affiliated with the official OpenCode team.</string>
+    <string name="e7SettingsNonAffiliation">RezZ-C is an independent fork of OpenCode Mobile. It is not built, maintained, endorsed by, or affiliated with the official OpenCode team.</string>
     <string name="e7SettingsDiagnosticOccurrences">%1$d occurrences</string>
     <string name="perfTraceTitle">Performance</string>
     <string name="perfTraceBody">How long each step took while the app has been open: connecting, loading, every request to the server. Kept in memory only and cleared when the app closes. The report holds names and timings, never messages or passwords.</string>
@@ -201,7 +201,7 @@
     <string name="starShareGroup">Tell others</string>
     <string name="starRowDetail">Helps others find the app</string>
     <string name="shareRowDetail">Send a link to a friend</string>
-    <string name="shareAppMessage">OpenCode Mobile: use your OpenCode coding agent from your phone. %1$s</string>
+    <string name="shareAppMessage">RezZ-C: use your OpenCode coding agent from your phone. %1$s</string>
     <string name="whatsNewTitle">What's new in %1$s</string>
     <string name="whatsNewShare">Share</string>
     <string name="whatsNewClose">Close</string>

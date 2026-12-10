@@ -666,7 +666,7 @@ class AndroidSettingsHost(
             override suspend fun copy(text: String): Outcome<Unit> =
                 withContext(dispatchers.main) {
                     attempt({ Failure.StorageRefused() }) {
-                        KitAndroidClipboard.write(application, text, KitClipboardMode.Sensitive, "OpenCode Mobile report")
+                        KitAndroidClipboard.write(application, text, KitClipboardMode.Sensitive, "RezZ-C report")
                     }
                 }
         }

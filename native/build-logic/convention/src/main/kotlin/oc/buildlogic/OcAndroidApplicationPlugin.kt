@@ -39,7 +39,7 @@ class OcAndroidApplicationPlugin : Plugin<Project> {
                 }
                 compileSdk { ocCompileSdk() }
                 defaultConfig {
-                    applicationId = Namespaces.APP
+                    applicationId = "com.rezzc.agent"
                     minSdk = Sdk.MIN
                     targetSdk = Sdk.TARGET
                     versionCode =
