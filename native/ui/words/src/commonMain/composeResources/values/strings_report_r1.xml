@@ -20,7 +20,7 @@
     <string name="reportR1Froze">Stopped responding · %1$s</string>
     <string name="reportR1ClosedForMemory">Closed by Android to free memory · %1$s</string>
     <string name="reportR1App">App</string>
-    <string name="reportR1AppValue">OpenCode Mobile %1$s (%2$s)</string>
+    <string name="reportR1AppValue">RezZ-C %1$s (%2$s)</string>
     <string name="reportR1Phone">Phone</string>
     <string name="reportR1Android">Android %1$s</string>
     <string name="reportR1Memory">%1$s GB memory</string>

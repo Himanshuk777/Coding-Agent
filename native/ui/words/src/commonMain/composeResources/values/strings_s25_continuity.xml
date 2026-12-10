@@ -4,7 +4,7 @@
     <string name="crashOfferSection">Crash reports</string>
     <string name="crashOfferSettingTitle">Offer crash reports</string>
     <string name="crashOfferSettingDetail">After the app closes unexpectedly, offer a report you can review first. Nothing is ever sent by itself.</string>
-    <string name="telemetryConsentTitle">Help improve OpenCode Mobile?</string>
+    <string name="telemetryConsentTitle">Help improve RezZ-C?</string>
     <string name="telemetryConsentBody">If you agree, the app sends anonymous usage and app health numbers, and crash reports, through Google Firebase. You can change each in Settings › Privacy and data.</string>
     <string name="telemetryConsentSends">Sent: pages and features used, whether connecting, sending and setup work, app speed, memory and storage ranges, crash reports. A random install ID.</string>
     <string name="telemetryConsentNever">Never sent: your code, conversations, files, server addresses or keys. No advertising ID.</string>

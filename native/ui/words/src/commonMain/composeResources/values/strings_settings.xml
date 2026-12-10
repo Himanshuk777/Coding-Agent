@@ -214,12 +214,12 @@
     <string name="keepRunningBatteryDetail">Lets the app keep running while you use other apps.</string>
     <string name="keepRunningBatteryDone">Allowed</string>
     <string name="keepRunningLockTitle">Lock it in Recent apps</string>
-    <string name="keepRunningLockNubia">Open Recent apps and pull OpenCode Mobile's card down until the lock shows.</string>
-    <string name="keepRunningLockSamsung">Open Recent apps, tap OpenCode Mobile's icon above its card and choose Keep open.</string>
-    <string name="keepRunningLockOther">Open Recent apps, long-press OpenCode Mobile's card and tap the lock.</string>
+    <string name="keepRunningLockNubia">Open Recent apps and pull RezZ-C's card down until the lock shows.</string>
+    <string name="keepRunningLockSamsung">Open Recent apps, tap RezZ-C's icon above its card and choose Keep open.</string>
+    <string name="keepRunningLockOther">Open Recent apps, long-press RezZ-C's card and tap the lock.</string>
     <string name="keepRunningAutostartTitle">Allow auto-start</string>
-    <string name="keepRunningAutostartDetail">Turn it on for OpenCode Mobile so the phone doesn't stop it in the background.</string>
-    <string name="keepRunningAutostartHuawei">Under App launch, set OpenCode Mobile to Manage manually and turn on all three switches.</string>
+    <string name="keepRunningAutostartDetail">Turn it on for RezZ-C so the phone doesn't stop it in the background.</string>
+    <string name="keepRunningAutostartHuawei">Under App launch, set RezZ-C to Manage manually and turn on all three switches.</string>
     <string name="keepRunningBackgroundTitle">Allow background activity</string>
     <string name="keepRunningBackgroundXiaomi">In App info › Battery saver, choose No restrictions.</string>
     <string name="keepRunningBackgroundOppo">In App info › Battery usage, allow background activity.</string>
@@ -227,7 +227,7 @@
     <string name="keepRunningBackgroundSamsung">In App info › Battery, choose Unrestricted, and keep the app out of Sleeping apps.</string>
     <string name="keepRunningBackgroundOther">In App info › Battery, choose Unrestricted or allow background running.</string>
     <string name="keepRunningOpen">Open</string>
-    <string name="keepRunningOpenFailed">This phone has no such screen. Open Settings › Apps › OpenCode Mobile instead.</string>
+    <string name="keepRunningOpenFailed">This phone has no such screen. Open Settings › Apps › RezZ-C instead.</string>
     <string name="keepRunningFootnote">If Android still closes the app, it starts your phone's OpenCode again the next time you open it.</string>
     <string name="thermalGuardSettingDetail">The team pauses with its work kept and resumes by itself once the phone cools.</string>
     <string name="savedPermissionsIntro">Actions the agent may take in this project without asking you first. Revoke one and the agent asks again.</string>
@@ -410,7 +410,7 @@
     <string name="aiSetupAllSources">All sources</string>
     <string name="manageSpaceTitle">Clear this app's storage</string>
     <string name="manageSpaceMeasuring">Measuring what is stored…</string>
-    <string name="manageSpaceIntro">Clearing deletes everything OpenCode Mobile keeps on this phone, and it cannot be undone. Export your projects first if you want to keep them.</string>
+    <string name="manageSpaceIntro">Clearing deletes everything RezZ-C keeps on this phone, and it cannot be undone. Export your projects first if you want to keep them.</string>
     <string name="manageSpaceExportFirst">Export projects first</string>
     <string name="manageSpaceClearCache">Clear the app's cache only</string>
     <string name="manageSpaceClearCacheDetail">Frees %1$s. Projects, servers and settings stay.</string>
@@ -421,7 +421,7 @@
     <string name="manageSpaceDeleteAll">Delete everything</string>
     <string name="manageSpaceDeleteAllDetail">Deletes all of the list below and closes the app</string>
     <string name="manageSpaceDeleteTitle">Delete everything?</string>
-    <string name="manageSpaceDeleteBody">OpenCode Mobile then starts again as if it were new. This cannot be undone.</string>
+    <string name="manageSpaceDeleteBody">RezZ-C then starts again as if it were new. This cannot be undone.</string>
     <string name="manageSpaceLostServer">On this phone and its conversations</string>
     <plurals name="manageSpaceLostProjects">
         <item quantity="one">1 project (%2$s)</item>
@@ -476,7 +476,7 @@
     <string name="projectExportFailed">The export stopped before it finished. Try again.</string>
     <string name="projectExportProjectsLabel">Projects</string>
     <string name="thisPhoneExportProjects">Export projects</string>
-    <string name="manageSpaceIntroNothingToExport">Clearing deletes everything OpenCode Mobile keeps on this phone, and it cannot be undone.</string>
+    <string name="manageSpaceIntroNothingToExport">Clearing deletes everything RezZ-C keeps on this phone, and it cannot be undone.</string>
     <string name="effectsGlowStyleClassic">Classic</string>
     <string name="effectsGlowStyleSoft">Soft ring</string>
     <string name="e7LocaleUiJapanese">日本語</string>
@@ -792,7 +792,7 @@
     <string name="appUpdateOwnSignature">This app's signature</string>
     <string name="appUpdateFileSignature">The update's signature</string>
     <string name="appUpdateNoBrowser">No browser on this device can open that link.</string>
-    <string name="browserModeIntro">This is OpenCode Mobile running in a web browser. Remote OpenCode servers work as they do in the phone app. Features that need the phone itself are not offered here.</string>
+    <string name="browserModeIntro">This is RezZ-C running in a web browser. Remote OpenCode servers work as they do in the phone app. Features that need the phone itself are not offered here.</string>
     <string name="browserModeAvailableHeading">Available in the browser</string>
     <string name="browserModeAvailableServers">Connect to OpenCode servers, chat, approve requests, browse files, and follow activity.</string>
     <string name="browserModeAvailableKeyboard">Keyboard shortcuts, right-click menus, and drag-and-drop attachments on a desktop browser.</string>
