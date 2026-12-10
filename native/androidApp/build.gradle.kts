@@ -164,6 +164,17 @@ android {
     // gate). -PocReleaseDebugSigned=true signs it with this machine's debug key for a build-shape proof only: the
     // identity gate refuses that APK, so it can never be delivered.
     signingConfigs {
+        // RezZ-C: one checked-in debug key for every build, so a CI APK updates in place instead of
+        // rotating a fresh key each run. It is a debug identity only (see native/ci/README.md), never a store key.
+        val rezzcPreviewKey = rootProject.file("ci/rezzc-preview.jks")
+        getByName("debug") {
+            if (rezzcPreviewKey.isFile) {
+                storeFile = rezzcPreviewKey
+                storePassword = "android"
+                keyAlias = "androiddebugkey"
+                keyPassword = "android"
+            }
+        }
         if (releaseSigning.complete) {
             create("lineage") {
                 storeFile = releaseSigning.storeFile
