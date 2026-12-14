@@ -114,11 +114,11 @@ public data class Effects(
     val motion: MotionLevel = MotionLevel.Full,
     val activityGlow: Boolean = true,
     val glowStyle: GlowStyle = GlowStyle.Classic,
-    val liveBackground: Boolean = false,
+    val liveBackground: Boolean = true,
     val liveHeldByStyle: Boolean = false,
     val liveStyle: String = DEFAULT_LIVE_STYLE,
     val liveIntensity: LiveIntensity = LiveIntensity.Normal,
-    val surfaceStyle: SurfaceStyle = SurfaceStyle.Solid,
+    val surfaceStyle: SurfaceStyle = SurfaceStyle.Glass,
     val fineTune: FineTune = FineTune.None,
 ) {
     public val celebrations: Boolean get() = motion == MotionLevel.Full
@@ -127,20 +127,20 @@ public data class Effects(
     public fun withSurfaceStyle(style: SurfaceStyle): Effects = copy(surfaceStyle = style, fineTune = FineTune.None)
 
     public companion object {
-        public const val DEFAULT_LIVE_STYLE: String = "aurora"
+        public const val DEFAULT_LIVE_STYLE: String = "mesh"
         public val Defaults: Effects = Effects()
     }
 }
 
 /** One acknowledged snapshot of every device preference. */
 public data class DevicePreferences(
-    val appearance: AppearanceChoice = AppearanceChoice.Dark,
+    val appearance: AppearanceChoice = AppearanceChoice.Light,
     val themePack: ThemePack = ThemePack.OpenCode,
     val locale: LocaleChoice = LocaleChoice.System,
     val effects: Effects = Effects.Defaults,
     val textSize: TextSize = TextSize.Normal,
     /** The Accent swatch id; null matches the theme. */
-    val accent: String? = null,
+    val accent: String? = "node",
     val frost: FrostStrength = FrostStrength.Balanced,
     val glassLook: GlassLookChoice = GlassLookChoice.Glossy,
     /** The Glass lab's stored block (`oc.glassTuning`); null = never tuned, the shipped glass. */

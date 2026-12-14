@@ -153,8 +153,8 @@ public class Preferences(
 
     private fun edits(change: PreferenceChange, current: DevicePreferences): Map<String, Any?> = when (change) {
         PreferenceChange.ResetAppearance -> effectEdits(current.effects, Effects.Defaults) + mapOf(
-            K.APPEARANCE to AppearanceChoice.Dark.wire, K.THEME_PACK to ThemePack.OpenCode.wire,
-            K.ACCENT to null, K.TEXT_SIZE to TextSize.Normal.wire, K.FROST to FrostStrength.Balanced.wire,
+            K.APPEARANCE to AppearanceChoice.Light.wire, K.THEME_PACK to ThemePack.OpenCode.wire,
+            K.ACCENT to "node", K.TEXT_SIZE to TextSize.Normal.wire, K.FROST to FrostStrength.Balanced.wire,
             K.GLASS_EDGES to null, K.GLASS_LOOK to null, K.WAIT_MARKS to null,
         )
         is PreferenceChange.Appearance -> mapOf(K.APPEARANCE to change.value.wire)
@@ -236,25 +236,25 @@ public class Preferences(
             if (motion == MotionLevel.Full && raw(K.CELEBRATIONS) == false) motion = MotionLevel.Calm
             val language = raw(K.LOCALE) as? String
             return DevicePreferences(
-                appearance = wireOf<AppearanceChoice>(raw(K.APPEARANCE)) ?: AppearanceChoice.Dark,
+                appearance = wireOf<AppearanceChoice>(raw(K.APPEARANCE)) ?: AppearanceChoice.Light,
                 themePack = wireOf<ThemePack>(raw(K.THEME_PACK)) ?: ThemePack.OpenCode,
                 locale = LocaleChoice.entries.firstOrNull { it.code != null && it.code == language } ?: LocaleChoice.System,
                 effects = Effects(
                     motion = motion,
                     activityGlow = bool(K.GLOW, true),
                     glowStyle = wireOf<GlowStyle>(raw(K.GLOW_STYLE)) ?: GlowStyle.Classic,
-                    liveBackground = bool(K.LIVE_BACKGROUND, false),
+                    liveBackground = bool(K.LIVE_BACKGROUND, true),
                     liveHeldByStyle = bool(K.LIVE_HELD_BY_STYLE, false),
                     liveStyle = raw(K.LIVE_STYLE) as? String ?: Effects.DEFAULT_LIVE_STYLE,
                     liveIntensity = wireOf<LiveIntensity>(raw(K.LIVE_INTENSITY)) ?: LiveIntensity.Normal,
-                    surfaceStyle = wireOf<SurfaceStyle>(raw(K.SURFACE_STYLE)) ?: SurfaceStyle.Solid,
+                    surfaceStyle = wireOf<SurfaceStyle>(raw(K.SURFACE_STYLE)) ?: SurfaceStyle.Glass,
                     fineTune = FineTune(
                         corners = wireOf<Corners>(raw(K.CORNERS)),
                         density = wireOf<Density>(raw(K.DENSITY)),
                     ),
                 ),
                 textSize = wireOf<TextSize>(raw(K.TEXT_SIZE)) ?: TextSize.Normal,
-                accent = (raw(K.ACCENT) as? String)?.takeIf { it.isNotEmpty() },
+                accent = (raw(K.ACCENT) as? String)?.takeIf { it.isNotEmpty() } ?: "node",
                 frost = wireOf<FrostStrength>(raw(K.FROST)) ?: FrostStrength.Balanced,
                 // The retired edges key is read only until the migration deletes it (see glassLookMigration).
                 glassLook = wireOf<GlassLookChoice>(raw(K.GLASS_LOOK))

@@ -13,6 +13,7 @@ public data class AccentSwatch(val id: String, val dark: Argb, val light: Argb) 
 public object Accents {
     public val swatches: List<AccentSwatch> =
         listOf(
+            AccentSwatch("node", argb(0xFF83CD29), argb(0xFF5FA04E)),
             AccentSwatch("mint", argb(0xFF3DDC8A), argb(0xFF087F43)),
             AccentSwatch("teal", argb(0xFF3CCFCF), argb(0xFF0D7377)),
             AccentSwatch("blue", argb(0xFF5AB0FF), argb(0xFF1F6FEB)),

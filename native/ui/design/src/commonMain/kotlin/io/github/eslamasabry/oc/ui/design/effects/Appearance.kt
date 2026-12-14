@@ -9,7 +9,7 @@ import io.github.eslamasabry.oc.ui.design.text.AppTextSize
 import io.github.eslamasabry.oc.ui.design.tokens.Density
 
 /**
- * `oc.appearance`. The default is Dark (plan 06 §4.2). Saver: true black, motion off, Style Solid.
+ * `oc.appearance`. Default is Light (RezZ). Saver: true black, motion off, Style Solid.
  */
 public enum class AppearanceMode {
     System,
@@ -29,14 +29,14 @@ public typealias KitSurfaceStyle = Style
  * activity glow live here; deferred live backgrounds retain their stored choices outside the render contract.
  */
 public data class KitAppearance(
-    val mode: AppearanceMode = AppearanceMode.Dark,
+    val mode: AppearanceMode = AppearanceMode.Light,
     /**
      * `oc.themePack`; Graphite by default. Material You falls back to Graphite without the
      * platform's tones.
      */
     val pack: PackId = PackId.Opencode,
     /** `oc.appearanceAccent` swatch id; null = Match theme. An unknown id reads Match theme. */
-    val accent: String? = null,
+    val accent: String? = "node",
     val textSize: AppTextSize = AppTextSize.Normal,
     val motion: MotionLevel = MotionLevel.Full,
     /** Always true at the switch: no stored key exists (plan 06 §4.9). */
@@ -44,7 +44,7 @@ public data class KitAppearance(
     val density: Density = Density.Comfortable,
     val frost: FrostStrength = FrostStrength.Balanced,
     /** `oc.effectsSurfaceStyle`; Saver and platform high contrast resolve the style actually drawn (B-KIT-039). */
-    val style: Style = Style.Solid,
+    val style: Style = Style.Glass,
     /** `oc.effectsCorners` / `oc.effectsDensity`: null = the style's own (B-KIT-017). */
     val fineTune: FineTuneChoice = FineTuneChoice.None,
     /** `oc.glassLook` (the Glass look picker): Glossy by default (glass looks D4). */
@@ -52,9 +52,9 @@ public data class KitAppearance(
     val activityGlow: Boolean = true,
     val softGlow: Boolean = false,
     val celebrations: Boolean = true,
-    val liveBackground: Boolean = false,
+    val liveBackground: Boolean = true,
     val liveHeldByStyle: Boolean = false,
-    val liveStyle: String = "aurora",
+    val liveStyle: String = "mesh",
     /**
      * `oc.effectsLiveIntensity` as Flutter's `KitLiveIntensity.strength`: Subtle .7, Normal 1, Bold 1.6 (FG:
      * lib/state/effects.dart:45-47 at GLASS_REF). A style may cap it (`LivePolicy.cap`).
