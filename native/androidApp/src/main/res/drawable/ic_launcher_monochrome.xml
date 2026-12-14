@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- RezZ-C silhouette, tinted by the supporting launcher. -->
+<!-- RezZ silhouette, tinted by the supporting launcher. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
     <path
-        android:pathData="M37,33 H71 L37,75 H71"
+        android:pathData="M42,34 L42,74 M42,36 H58 A12,10 0 0,1 58,56 H42 L64,74"
         android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="10"
+        android:strokeWidth="8"
         android:strokeLineCap="round"
-        android:strokeLineJoin="round" />
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
 </vector>
