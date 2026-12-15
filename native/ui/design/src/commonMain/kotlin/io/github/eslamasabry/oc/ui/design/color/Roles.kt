@@ -69,21 +69,21 @@ public object Graphite {
 }
 
 /**
- * RezZ's default palette: light, glassy, Node-green accent. The HTML reference uses a white/light
- * ground with frosted surfaces and a breathing mesh background; Node green is the main accent.
- * Editorial primitives stay untouched so other packs are unchanged; only the default (Graphite,
- * stored as `opencode`) is re-toned.
+ * RezZ default palette: light, glassy, clean white/slate surfaces with Node-green accent.
+ * Matches the provided HTML's light glass look (frosted white surfaces, slate text) while
+ * keeping Node green as the primary accent. Mesh background provides the breathing color.
+ * Only the default (Graphite, stored as `opencode`) is re-toned.
  */
 private fun Roles.rezzAuroraDark(): Roles =
     copy(
-        ground = argb(0xFF0F1A14),
-        surface1 = argb(0xCC16241C),
-        surface2 = argb(0xD91C2E24),
-        surface3 = argb(0xE6243A2E),
+        ground = argb(0xFF0B1210),
+        surface1 = argb(0xCC141E1A),
+        surface2 = argb(0xD91B2924),
+        surface3 = argb(0xE623342E),
         hairline = argb(0x335FA04E),   // node rim
-        text1 = argb(0xFFF0FDF4),
-        text2 = argb(0xFFA7C4AE),
-        text3 = argb(0xFF86A68F),
+        text1 = argb(0xFFF1F5F9),
+        text2 = argb(0xFFA8BDB2),
+        text3 = argb(0xFF86A395),
         accent = argb(0xFF83CD29),     // Node green (bright)
         onAccent = argb(0xFF0F1A00),
         partner = argb(0xFF5FA04E),    // Node green
@@ -94,7 +94,7 @@ private fun Roles.rezzAuroraDark(): Roles =
         attentionSurface = argb(0x1AFCD34D),
         attentionLine = argb(0x59FCD34D),
         success = argb(0xFF6EE7A0),
-        scrim = argb(0xA6000A06),
+        scrim = argb(0xA6000008),
         codeKeyword = argb(0xFF83CD29),
         codeString = argb(0xFFFCA5A5),
         codeType = argb(0xFF7DD3FC),
@@ -103,14 +103,14 @@ private fun Roles.rezzAuroraDark(): Roles =
 
 private fun Roles.rezzAuroraLight(): Roles =
     copy(
-        ground = argb(0xFFF7FAF8),
-        surface1 = argb(0xCCFFFFFF),   // frosted glass
-        surface2 = argb(0xE6FFFFFF),
-        surface3 = argb(0xF2F8FBF9),
-        hairline = argb(0x335FA04E),   // node rim
-        text1 = argb(0xFF0F172A),
-        text2 = argb(0xFF475569),
-        text3 = argb(0xFF64748B),
+        ground = argb(0xFFF8FAFC),     // clean light ground (HTML)
+        surface1 = argb(0xD9FFFFFF),   // frosted glass
+        surface2 = argb(0xEBFFFFFF),
+        surface3 = argb(0xF5FFFFFF),
+        hairline = argb(0x2E5FA04E),   // subtle node rim
+        text1 = argb(0xFF0F172A),      // slate-900
+        text2 = argb(0xFF475569),      // slate-600
+        text3 = argb(0xFF64748B),      // slate-500
         accent = argb(0xFF5FA04E),     // Node green
         onAccent = argb(0xFFFFFFFF),
         partner = argb(0xFF3C873A),    // Node dark green
@@ -125,5 +125,5 @@ private fun Roles.rezzAuroraLight(): Roles =
         codeKeyword = argb(0xFF3C873A),
         codeString = argb(0xFFBE123C),
         codeType = argb(0xFF2563EB),
-        elevationShadow = argb(0x33000000),
+        elevationShadow = argb(0x26000000),
     )
