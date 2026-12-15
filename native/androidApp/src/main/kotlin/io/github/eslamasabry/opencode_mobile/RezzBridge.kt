@@ -66,8 +66,8 @@ class RezzBridge(
                         ChatStatus.Idle -> "idle"
                     })
                     o.put("lastActivityMs", item.lastActivityMs)
-                    o.put("body", item.lastMessageText ?: "")
-                    o.put("unread", item.unread)
+                    o.put("body", item.preview ?: "")
+                    o.put("unread", item.finishedUnseen || item.status == ChatStatus.NeedsYou)
                     arr.put(o)
                 }
                 emit("conversations", JSONObject().put("items", arr).put("loading", snap.loading))
@@ -126,9 +126,9 @@ class RezzBridge(
         s.put("profileId", w.ref.profileId.raw)
         s.put("sessionId", w.ref.sessionId.raw)
         s.put("title", w.title.value ?: "")
-        s.put("load", when (val l = w.load.value) {
+        s.put("load", when (w.load.value) {
             is ChatLoad.Loading -> "loading"
-            is ChatLoad.Ready -> "ready"
+            is ChatLoad.Live -> "ready"
             is ChatLoad.Failed -> "failed"
         })
         s.put("canSend", w.load.value is ChatLoad.Ready && w.readOnly.value == null)
@@ -158,32 +158,37 @@ class RezzBridge(
                 is PromptRow -> {
                     o.put("kind", "prompt")
                     o.put("text", row.text)
-                    o.put("status", row.status.name.lowercase())
-                    o.put("sendable", row.sendable)
-                    o.put("timeLabel", row.timeLabel ?: "")
+                    o.put("status", "sent")
+                    o.put("sendable", false)
+                    o.put("timeLabel", "")
                 }
                 is BlockRow -> {
                     o.put("kind", "assistant")
                     o.put("text", row.text)
-                    o.put("streaming", row.streaming)
+                    o.put("streaming", row.live)
                 }
                 is ThoughtRow -> {
                     o.put("kind", "thought")
                     o.put("text", row.text)
                     o.put("streaming", row.streaming)
-                    o.put("label", row.label ?: "Thinking")
+                    o.put("label", "Thinking")
                 }
                 is WorkLineRow -> {
                     o.put("kind", "work")
-                    o.put("text", row.text)
-                    o.put("tone", row.tone.name.lowercase())
-                    o.put("icon", row.icon.name.lowercase())
-                    o.put("whileRunning", row.whileRunning)
+                    val detail = buildString {
+                        append(row.calls)
+                        append(if (row.calls == 1) " step" else " steps")
+                        if (row.failed > 0) append(", ${row.failed} failed")
+                    }
+                    o.put("text", detail)
+                    o.put("tone", if (row.failed > 0) "warn" else "neutral")
+                    o.put("icon", "command")
+                    o.put("whileRunning", row.state.name.lowercase() == "running")
                 }
                 is NoticeRow -> {
                     o.put("kind", "notice")
-                    o.put("text", row.text)
-                    o.put("tone", row.tone.name.lowercase())
+                    o.put("text", row.notice.name)
+                    o.put("tone", "neutral")
                 }
                 is FooterRow -> {
                     // skip footers in simple chat rendering
