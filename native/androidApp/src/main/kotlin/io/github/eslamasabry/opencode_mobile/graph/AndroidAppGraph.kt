@@ -35,7 +35,7 @@ interface AndroidAppGraph : ViewModelGraph {
     val shell: ShellDependencies
     val chatWorlds: io.github.eslamasabry.oc.feature.chat.world.ChatWorlds
     val conversationsFeed: io.github.eslamasabry.oc.feature.chats.presentation.ConversationsFeed
-    val serverConnections: io.github.eslamasabry.oc.feature.chats.presentation.ServerConnections
+    val serverConnections: io.github.eslamasabry.oc.engine.connection.ServerConnections
 
     @Provides fun platformCapabilities(): PlatformCapabilities = PlatformCapabilities.android()
 
