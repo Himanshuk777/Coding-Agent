@@ -131,7 +131,7 @@ class RezzBridge(
             is ChatLoad.Live -> "ready"
             is ChatLoad.Failed -> "failed"
         })
-        s.put("canSend", w.load.value is ChatLoad.Ready && w.readOnly.value == null)
+        s.put("canSend", w.load.value is ChatLoad.Live && w.readOnly.value == null)
         s.put("readOnly", w.readOnly.value != null)
         s.put("link", w.link.value.toString())
         val pending = JSONArray()
@@ -170,7 +170,7 @@ class RezzBridge(
                 is ThoughtRow -> {
                     o.put("kind", "thought")
                     o.put("text", row.text)
-                    o.put("streaming", row.streaming)
+                    o.put("streaming", row.live)
                     o.put("label", "Thinking")
                 }
                 is WorkLineRow -> {
